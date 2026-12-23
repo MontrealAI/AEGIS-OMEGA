@@ -1,0 +1,22 @@
+{
+  "baseline_sha256": "212e8f0147799a0171bf06143a5477e2c85fc409b3ac4d0b288210c75b4f2073",
+  "candidate_sha256": "404a6bc5f8355a4eb8f529f9c3de26872c9dc458c5c4a5747cc0e03e66f2589d",
+  "counts": {
+    "availability_only_eligible": 1280,
+    "availability_only_invalid": 1260,
+    "cases": 4096,
+    "eligible": 20,
+    "held": 4076,
+    "oracle_disagreements": 0
+  },
+  "hold_reasons_nonexclusive": {
+    "artifact_identity": 2048,
+    "authority_record": 2048,
+    "continuity": 2048,
+    "distinct_reviews": 2048,
+    "independent_domains": 2816,
+    "recovery_evidence": 2048,
+    "regression_evidence": 2048
+  },
+  "scope": "synthetic finite conformance model; not production security or PQ verification"
+}
